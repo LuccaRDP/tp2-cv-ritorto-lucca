@@ -5,7 +5,7 @@ export default function sidebar() {
     <>
       {" "}
       <aside>
-        <h1>Lucca Ritorto</h1>
+        <h1>mi portfolio</h1>
         <h1>menu</h1>
         <nav>
           <NavLink to="/projects" className={({isActive}) => (isActive ? "seleccionado" : '')}> mis proyectos</NavLink>

@@ -1,11 +1,12 @@
 
+import Header from "../components/header.jsx"
+function About(){
 
-const About = () => {
-  return (
-    <div>
-      <h2>about</h2>
-    </div>
+  return(
+    <>
+    <Header titulo="sobre mi " subtitulo="conoce mas sobre mi vida personal"/>
+    
+    </>
   )
 }
-
 export default About

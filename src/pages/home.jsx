@@ -1,10 +1,10 @@
 
-
-const Home = () => {
+import Header from "../components/header.jsx"
+function Home(){
+  
+  
   return (
-    <div>
-      <h2>home</h2>
-    </div>
+    <Header titulo="bienvenidos " subtitulo="esta portfolio cuenta con toda la informacion necesaria para conocerme como programador"/>
   )
 }
 

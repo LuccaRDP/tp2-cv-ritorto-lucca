@@ -1,10 +1,7 @@
-
-
-const Contacts = () => {
+import Header from "../components/header.jsx"
+function Contacts(){
   return (
-    <div>
-      <h2>contact</h2>
-    </div>
+    <Header titulo="mi contacto" subtitulo="contactate llamando a estos numeros "/>
   )
 }
 

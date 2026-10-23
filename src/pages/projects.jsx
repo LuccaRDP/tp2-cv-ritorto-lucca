@@ -1,10 +1,8 @@
 
-
-const Projects = () => {
+import Header from "../components/header.jsx"
+function Projects(){
   return (
-    <div>
-      <h2>projects</h2>
-    </div>
+    <Header titulo="mis proyectos" subtitulo="conoce los proyectos que construi a lo largo de mi carrera "/>
   )
 }
 

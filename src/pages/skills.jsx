@@ -1,9 +1,8 @@
-
-
-const Skills = () => {
+import Header from "../components/header.jsx"
+function Skills(){
   return (
     <div>
-      <h2>skills</h2>
+      <Header titulo="mis habilidades" subtitulo="conoce mas sobre las habilidades que utilizo para desarrollar mis proyectos "/>
     </div>
   )
 }
