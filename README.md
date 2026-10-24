@@ -1,16 +1,37 @@
-# React + Vite
+# Tienda Norte
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Alumna:** Ana Gómez
+**Comisión:** 5
 
-Currently, two official plugins are available:
+## Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Catálogo online de una tienda de ropa, con páginas para remeras y pantalones,
+hecho con React y navegación entre secciones sin recargar la página.
 
-## React Compiler
+## Tecnologías
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- React Router DOM
+- Tailwind CSS
+- JavaScript
 
-## Expanding the ESLint configuration
+## Instalación
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+git clone https://github.com/anagomez/tienda-norte.git
+cd tienda-norte
+npm install
+```
+
+## Ejecución
+
+```
+npm run dev
+```
+
+Después abrir en el navegador la dirección que muestra la terminal (normalmente http://localhost:5173).
+
+## Repositorio
+
+[github.com/anagomez/tienda-norte](https://github.com/anagomez/tienda-norte)
