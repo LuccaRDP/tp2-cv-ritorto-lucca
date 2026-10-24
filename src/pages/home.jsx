@@ -4,7 +4,7 @@ function Home(){
   
   
   return (
-    <Header titulo="bienvenidos " subtitulo="esta portfolio cuenta con toda la informacion necesaria para conocerme como programador"/>
+    <Header titulo="DEVELOPER-FULLSTACK JR" subtitulo="este portfolio cuenta con toda la informacion necesaria para conocerme como programador"/>
   )
 }
 

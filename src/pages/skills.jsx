@@ -13,7 +13,9 @@ function Skills(){
     <div>
       
       <Header titulo="mis habilidades" subtitulo="conoce mas sobre las habilidades que utilizo para desarrollar mis proyectos "/>
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
       {herramientas.map((herramienta)=><Skillcard key={herramienta.id} nombre={herramienta.nombre} nivel={herramienta.nivel}/>)}
+      </div>
     </div>
   )
 }
