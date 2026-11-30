@@ -1,5 +1,5 @@
 import {useState} from 'react'
-function Projectcards({titulo,nivel,info,enlace}){
+function Projectcards({titulo,nivel,info,enlace,demo}){
    const[vermas,setVermas]=useState(false)
 
    function mostrar(){
@@ -15,7 +15,10 @@ function Projectcards({titulo,nivel,info,enlace}){
         <p>Nivel de desarrollo: <b className="text-white">{nivel}</b> </p>
         </span>
         {vermas && <p className="text-sm leading-relaxed text-neutral-300"><b className="text-green-500">Info:</b>{info}</p>}
-        {enlace && (<a className="w-fit text-sm font-semibold text-green-500 transition-colors hover:text-green-400" href={enlace} target="_blank" rel="noreferrer"> jarvis</a>)}
+        <div className="flex gap-4">
+        {enlace && (<a className="w-fit text-sm font-semibold text-green-500 transition-colors hover:text-green-400" href={enlace} target="_blank" rel="noreferrer">Ver código</a>)}
+        {demo && (<a className="w-fit text-sm font-semibold text-green-500 transition-colors hover:text-green-400" href={demo} target="_blank" rel="noreferrer">Ver demo</a>)}
+        </div>
         <button onClick={mostrar} className="w-fit rounded-lg bg-green-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-green-500">{vermas ? 'ver menos ': 'ver mas'} </button>
         </article>
     )
